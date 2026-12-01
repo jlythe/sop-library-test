@@ -15,4 +15,4 @@ New SOPs and revisions arrive as pull requests opened by the author. The departm
 
 | Code | Name | Approver |
 |---|---|---|
-| TEST | Test department | To be added |
+| TEST | Test department | Stephen Lythe (@slythe14) |

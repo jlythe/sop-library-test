@@ -1,6 +1,6 @@
 # Each department folder lists its approver. GitHub requests their review
 # automatically on any pull request that touches the folder.
 #
-# TEST department approver: Stephen Lythe (GitHub username to be added)
-# /sops/TEST/    @STEPHEN-USERNAME
-# /archive/TEST/ @STEPHEN-USERNAME
+# TEST department approver: Stephen Lythe
+/sops/TEST/    @slythe14
+/archive/TEST/ @slythe14
